@@ -60,7 +60,7 @@ Certifique-se de ter os seguintes softwares instalados:
 
 1.  Clone o repositório:
     ```bash
-    git clone https://docs.github.com/pt/repositories/creating-and-managing-repositories/quickstart-for-repositories
+    git clone https://github.com/VagnerBeraldo/apiTesteDeCrudGenerico
     cd crudunico
     ```
 2.  **Compile e instale** o projeto para garantir que o MapStruct gere as implementações dos *Mappers*:
