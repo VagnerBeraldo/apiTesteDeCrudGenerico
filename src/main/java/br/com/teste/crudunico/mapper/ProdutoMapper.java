@@ -17,7 +17,5 @@ public interface ProdutoMapper {
 
     List<ProdutoResponseDTO> toResponseDTOList(List<Produto> produtos);
 
-    // Nota: O método de update continua funcionando, pois o MapStruct
-    // acessa os métodos de leitura (getters) do record.
     void updateEntityFromDto(ProdutoRequestDTO dto, @MappingTarget Produto entity);
 }
